@@ -114,3 +114,7 @@ Tickets are saved in `helpdesk.db`, next to `server.py`. To keep them somewhere 
 - Search matches words, not meaning, and knows only a few synonyms.
 
 A production version would connect to a real ticketing system's API and check who is asking.
+
+## License
+
+[MIT](LICENSE)

@@ -77,7 +77,7 @@ Other MCP clients that can start a local (stdio) server need the same command an
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[AI assistant] <-->|MCP over stdio| B[server.py<br>the seven tools]
     B <--> C[helpdesk.py<br>rules and logic]
     C <--> D[(helpdesk.db<br>SQLite)]
